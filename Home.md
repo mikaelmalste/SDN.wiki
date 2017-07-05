@@ -2,7 +2,7 @@
 
 [Wiki](https://github.com/mikaelmalste/SDN/wiki)
 
-Cyber Trust](https://cybertrust.labranet.jamk.fi/ct/public/blob/master/README.md)
+[Cyber Trust](https://cybertrust.labranet.jamk.fi/ct/public/blob/master/README.md)
 
 [Case Zodiac FX](https://github.com/mikaelmalste/SDN/blob/master/ZodiacFX/README.md)
 
