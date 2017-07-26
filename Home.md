@@ -1,7 +1,5 @@
 <img src="https://github.com/mikaelmalste/SDN/blob/master/pictures/overflow_A3.png?raw=true" width="800" />
 
-[Wiki](https://github.com/mikaelmalste/SDN/wiki)
-
 # Final working solution
 
 __[Final working solution](https://github.com/mikaelmalste/SDN/blob/master/FinalVersion/README.md)__
